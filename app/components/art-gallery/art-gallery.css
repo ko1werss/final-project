@@ -1,0 +1,107 @@
+.art-gallery {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.art-gallery__hero {
+    position: relative;
+    height: 400px;
+    background: linear-gradient(135deg, #1f2937 0%, #374151 50%, #1f2937 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.art-gallery__hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(31, 41, 55, 0.6), rgba(31, 41, 55, 0.4));
+}
+
+.art-gallery__hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+.art-gallery__hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 16px;
+    letter-spacing: -0.025em;
+}
+
+.art-gallery__hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 32px;
+    color: #e5e7eb;
+    font-weight: 300;
+}
+
+.art-gallery__search-bar {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.art-gallery__search-input {
+    flex: 1;
+    padding: 16px 24px;
+    font-size: 1.125rem;
+    border: none;
+    outline: none;
+    color: #1f2937;
+}
+
+.art-gallery__search-button {
+    background-color: #fbbf24;
+    border: none;
+    padding: 0 32px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.art-gallery__search-button:hover {
+    background-color: #f59e0b;
+}
+
+.art-gallery__categories-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 64px 20px;
+}
+
+.art-gallery__categories-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1f2937;
+    margin-bottom: 48px;
+    letter-spacing: -0.025em;
+}
+
+.art-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.art-gallery__no-results {
+    text-align: center;
+    padding: 80px 0;
+    color: #6b7280;
+    font-size: 1.25rem;
+}
+
+
+.art-gallery__modal-content {
+   height: 100%;
+}
